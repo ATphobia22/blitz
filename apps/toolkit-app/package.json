@@ -62,7 +62,7 @@
     "preview-email": "3.0.7",
     "typescript": "^4.8.4",
     "vite-tsconfig-paths": "3.6.0",
-    "vitest": "0.25.3"
+    "vitest": "4.1.0"
   },
   "private": true
 }
